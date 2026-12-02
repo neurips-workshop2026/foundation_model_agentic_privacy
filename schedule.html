@@ -264,11 +264,27 @@
 
 <section id="invited-talks">
   <h2>Invited Talks</h2>
-  <hr />
+  <hr>
 
-  <article id="talk-aurelien-bellet">
-    <h3><a href="index.html#speaker-aurelien-bellet">Aurélien Bellet</a></h3>
-    <h4>Post-Hoc Privacy Evaluation of Large Opaque Models: From Membership Inference to DP Auditing</h4>
+  <!-- Aurélien Bellet -->
+  <article id="talk-aurelien-bellet" class="invited-talk-card">
+    <div class="invited-talk-header">
+      <img class="invited-talk-photo"
+           src="photos/Inria-0231-556.jpg"
+           alt=""
+           loading="lazy">
+
+      <div>
+        <h3 class="invited-talk-speaker">
+          <a href="index.html#speaker-aurelien-bellet">Aurélien Bellet</a>
+        </h3>
+        <h4 class="invited-talk-title">
+          Post-Hoc Privacy Evaluation of Large Opaque Models:
+          From Membership Inference to DP Auditing
+        </h4>
+      </div>
+    </div>
+
     <p>
       Large-scale AI models are increasingly difficult to assess for privacy: their
       training data and pipelines are often inaccessible, and rigorous evaluation
@@ -299,20 +315,84 @@
     </p>
   </article>
 
-  <article id="talk-carmela-troncoso">
-    <h3><a href="index.html#speaker-carmela-troncoso">Carmela Troncoso</a></h3>
-    <p>Title and abstract TBD.</p>
-    </article>
+  <!-- Carmela Troncoso -->
+  <article id="talk-carmela-troncoso" class="invited-talk-card">
+    <div class="invited-talk-header">
+      <img class="invited-talk-photo"
+           src="photos/EPFL_Carmela_Troncoso.jpg"
+           alt=""
+           loading="lazy">
 
-  <article id="talk-florence-gsell">
-    <h3><a href="index.html#speaker-florence-gsell">Florence G’sell</a></h3>
-    <h4>Can AI Models Be Developed in Compliance with Data Protection Law? A Comparison of Europe and the United States</h4>
-    <p>Generative AI models are trained on vast amounts of personal data collected from the web or drawn from interactions with users. This talk compares European and U.S. law to ask whether these training practices are compatible with data protection requirements in practice. In Europe, the General Data Protection Regulation (GDPR) allows developers to rely on legitimate interests as a legal basis for training models, provided certain conditions are met. Once a model has been trained, however, developers may find it difficult to meet the GDPR’s accuracy requirement or to give effect to the right to erasure. Whether the model itself contains personal data remains an open question, and the proposed GDPR reform currently under negotiation leaves that question unresolved. In the United States, in the absence of a comprehensive federal privacy law, publicly available information largely falls outside the scope of privacy protections. The main legal risks for developers arise from state laws, which the federal administration and some members of Congress are seeking to curtail. The two systems nevertheless converge on the need for transparency about the data used to train AI models. The talk concludes by examining whether technical tools such as machine unlearning and differential privacy can make it feasible to meet these requirements in practice, and where the limits of these tools currently lie.</p>
+      <div>
+        <h3 class="invited-talk-speaker">
+          <a href="index.html#speaker-carmela-troncoso">Carmela Troncoso</a>
+        </h3>
+        <!-- Add <h4 class="invited-talk-title">Confirmed title</h4> here. -->
+      </div>
+    </div>
+
+    <p>Title and abstract TBD.</p>
   </article>
 
-  <article id="talk-pierre-fernandez">
-    <h3><a href="index.html#speaker-pierre-fernandez">Pierre Fernandez</a></h3>
-    <h4>Watermarks and their radioactivity</h4>
+  <!-- Florence G’sell -->
+  <article id="talk-florence-gsell" class="invited-talk-card">
+    <div class="invited-talk-header">
+      <img class="invited-talk-photo"
+           src="photos/top_pick_rsd25_070_0142a.jpg"
+           alt=""
+           loading="lazy">
+
+      <div>
+        <h3 class="invited-talk-speaker">
+          <a href="index.html#speaker-florence-gsell">Florence G’sell</a>
+        </h3>
+        <h4 class="invited-talk-title">
+          Can AI Models Be Developed in Compliance with Data Protection Law?
+          A Comparison of Europe and the United States
+        </h4>
+      </div>
+    </div>
+
+    <p>
+      Generative AI models are trained on vast amounts of personal data collected
+      from the web or drawn from interactions with users. This talk compares
+      European and U.S. law to ask whether these training practices are compatible
+      with data protection requirements in practice. In Europe, the General Data
+      Protection Regulation (GDPR) allows developers to rely on legitimate interests
+      as a legal basis for training models, provided certain conditions are met.
+      Once a model has been trained, however, developers may find it difficult to
+      meet the GDPR’s accuracy requirement or to give effect to the right to
+      erasure. Whether the model itself contains personal data remains an open
+      question, and the proposed GDPR reform currently under negotiation leaves
+      that question unresolved. In the United States, in the absence of a
+      comprehensive federal privacy law, publicly available information largely
+      falls outside the scope of privacy protections. The main legal risks for
+      developers arise from state laws, which the federal administration and some
+      members of Congress are seeking to curtail. The two systems nevertheless
+      converge on the need for transparency about the data used to train AI
+      models. The talk concludes by examining whether technical tools such as
+      machine unlearning and differential privacy can make it feasible to meet
+      these requirements in practice, and where the limits of these tools
+      currently lie.
+    </p>
+  </article>
+
+  <!-- Pierre Fernandez -->
+  <article id="talk-pierre-fernandez" class="invited-talk-card">
+    <div class="invited-talk-header">
+      <img class="invited-talk-photo"
+           src="photos/avatar.jpg"
+           alt=""
+           loading="lazy">
+
+      <div>
+        <h3 class="invited-talk-speaker">
+          <a href="index.html#speaker-pierre-fernandez">Pierre Fernandez</a>
+        </h3>
+        <h4 class="invited-talk-title">Watermarks and their radioactivity</h4>
+      </div>
+    </div>
+
     <p>
       We usually know little about the data that large models are trained on, which
       makes it hard to check whether someone’s content was used for training. This
@@ -329,10 +409,34 @@
     </p>
   </article>
 
-  <article id="talk-reza-shokri">
-    <h3><a href="index.html#speaker-reza-shokri">Reza Shokri</a></h3>
-    <h4>PrivacyFlow: Contextual Integrity for Autonomous Agents</h4>
-    <p>Autonomous agents turn privacy from a static release problem into a sequential decision problem over information flows. To respect user privacy expectations, I argue that agents must reason over data provenance, a recipient’s epistemic state, and the risks of context collapse. We investigate these dynamics through PrivacyBench, an evaluation environment measuring compositional and inferential leakage across agentic workflows. Finally, we introduce PrivacyFlow, an information-flow control framework that anticipates downstream inferences before acting, exposing the core trade-offs among privacy, utility, and autonomy.
+  <!-- Reza Shokri -->
+  <article id="talk-reza-shokri" class="invited-talk-card">
+    <div class="invited-talk-header">
+      <img class="invited-talk-photo"
+           src="photos/Reza_Shokri.jpg"
+           alt=""
+           loading="lazy">
+
+      <div>
+        <h3 class="invited-talk-speaker">
+          <a href="index.html#speaker-reza-shokri">Reza Shokri</a>
+        </h3>
+        <h4 class="invited-talk-title">
+          PrivacyFlow: Contextual Integrity for Autonomous Agents
+        </h4>
+      </div>
+    </div>
+
+    <p>
+      Autonomous agents turn privacy from a static release problem into a
+      sequential decision problem over information flows. To respect user privacy
+      expectations, I argue that agents must reason over data provenance, a
+      recipient’s epistemic state, and the risks of context collapse. We investigate
+      these dynamics through PrivacyBench, an evaluation environment measuring
+      compositional and inferential leakage across agentic workflows. Finally, we
+      introduce PrivacyFlow, an information-flow control framework that anticipates
+      downstream inferences before acting, exposing the core trade-offs among
+      privacy, utility, and autonomy.
     </p>
   </article>
 </section>
