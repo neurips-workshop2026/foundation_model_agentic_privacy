@@ -538,3 +538,16 @@ section hr {
 #invited-talks .invited-talk-card > p:last-child {
   margin-bottom: 0;
 }
+
+.spotlight-papers {
+  margin: 0.35rem 0 0;
+  padding-inline-start: 1.15em;
+  list-style: disc outside;
+  font-size: 0.9em;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.spotlight-papers li + li {
+  margin-top: 0.3em;
+}
